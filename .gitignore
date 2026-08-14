@@ -1,0 +1,15 @@
+# Dependencies & System
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Environment & Secrets
+.env
+.env.local
+.env.production
+*.pem
+*.key
+
+# Antigravity Scratch Files
+scratch/*.py
